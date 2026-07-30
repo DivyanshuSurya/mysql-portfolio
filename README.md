@@ -1,3 +1,6 @@
 # mysql-portfolio
 
-Select * from RAW;
+use Arsenel;
+
+Select * from RAW; 
+
